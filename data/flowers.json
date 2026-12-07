@@ -3,7 +3,8 @@
     "name": "Абрикосовый ирис",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "Мэй Мэй"
     ],
     "image": "images/abrikosovyi-iris.webp",
     "points": 23,
@@ -39,7 +40,8 @@
       "Кім Чі",
       "ЧуСюэ",
       "Avelora",
-      "Світлана"
+      "Світлана",
+      "Тінка"
     ],
     "image": "images/alyi-himonant.webp",
     "points": 21,
@@ -101,7 +103,8 @@
     "players": [
       "Е Сю",
       "АняРам",
-      "Асто"
+      "Асто",
+      "Тінка"
     ],
     "image": "images/belaya-anemona.webp",
     "points": 21,
@@ -221,7 +224,8 @@
       "ЛиИюнь",
       "Vika",
       "Avelora",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Чжао Лу Сы"
     ],
     "image": "images/vifleemskaya-zvezda.webp",
     "points": 23,
@@ -508,7 +512,8 @@
       "Кім Чі",
       "ЧуСюэ",
       "ХваЧен",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "ХваЧен"
     ],
     "image": "images/lazurnaya-enotera.webp",
     "points": 21,
@@ -943,7 +948,8 @@
       "ЛуНина",
       "Тінка",
       "Vika",
-      "Avelora"
+      "Avelora",
+      "Мэй Мэй"
     ],
     "image": "images/rozovyi-lileinik.webp",
     "points": 23,
@@ -1309,7 +1315,8 @@
       "Divora",
       "Мэй Мэй",
       "ЧуСюэ",
-      "Кім Чі"
+      "Кім Чі",
+      "Avelora"
     ],
     "image": "images/zolotisto-belyi-iris.webp",
     "points": 21,
@@ -1665,7 +1672,10 @@
       "Avelora",
       "СонНян",
       "ЧуСюэ",
-      "ЛуНина"
+      "ЛуНина",
+      "Мэй Мэй",
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/fioletovyi-antirrinum.webp",
     "points": 23,
@@ -1691,6 +1701,17 @@
       "Тінка"
     ],
     "image": "images/fioletovaya-moreya.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Белая морея",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/belaya-moreya.webp",
     "points": null,
     "upgradedPoints": null,
     "active": true
@@ -1826,7 +1847,8 @@
     "players": [
       "Ким Мари",
       "ЧуСюэ",
-      "Асто"
+      "Асто",
+      "Чжао Лу Сы"
     ],
     "image": "images/rozovyi-korall.webp",
     "points": 21,
@@ -1867,7 +1889,9 @@
     "players": [
       "Ким Мари",
       "Е Сю",
-      "Асто"
+      "Асто",
+      "Divora",
+      "ХваЧен"
     ],
     "image": "images/puntsovaya-aktiniya.webp",
     "points": 21,
@@ -1904,7 +1928,8 @@
     "name": "Светло-алый стрелолист",
     "category": "purple",
     "players": [
-      "Е Сю"
+      "Е Сю",
+      "Тінка"
     ],
     "image": "images/svetlo-alyi-strelolist.webp",
     "points": 23,
@@ -1930,7 +1955,8 @@
     "category": "purple",
     "players": [
       "Мэй Мэй",
-      "СонНян"
+      "СонНян",
+      "Кім Чі"
     ],
     "image": "images/temno-krasnyi-moroznik.webp",
     "points": 21,
@@ -1959,7 +1985,8 @@
       "Кім Чі",
       "СонНян",
       "АняРам",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "ЧуСюэ"
     ],
     "image": "images/rumyanyi-pion-shaoyao.webp",
     "points": 23,
@@ -1990,6 +2017,28 @@
     "active": true
   },
   {
+    "name": "Розовый звездный флокс",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/rozovyi-zvezdnyi-floks.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Фиолетовый звездный флокс",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/fioletovyi-zvezdnyi-floks.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
     "name": "Жёлтая роза Бэнкс",
     "category": "purple",
     "players": [
@@ -2001,11 +2050,23 @@
     "active": true
   },
   {
+    "name": "Персиковая роза Бэнкс",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/persikovaya-roza-benks.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
     "name": "Оранжевая актиния",
     "category": "purple",
     "players": [
       "ЧуСюэ",
-      "Асто"
+      "Асто",
+      "Divora"
     ],
     "image": "images/oranzhevaya-aktiniya.webp",
     "points": 21,
@@ -2019,7 +2080,9 @@
       "Divora",
       "МяоШу",
       "Кім Чі",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Vika",
+      "Мэй Мэй"
     ],
     "image": "images/zheltaya-enotera.webp",
     "points": 21,
@@ -2047,7 +2110,8 @@
       "ХваЧен",
       "Чжао Лу Сы",
       "ЧуСюэ",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Мэй Мэй"
     ],
     "image": "images/rozovyi-shipovnik.webp",
     "points": 21,
@@ -2295,12 +2359,13 @@
     "name": "Фиолетовый стрелолист",
     "category": "purple",
     "players": [
+      "Тінка"
 
     ],
     "image": "images/fioletovyi-strelolist.webp",
     "points": 23,
     "upgradedPoints": 46,
-    "active": false
+    "active": true
   },
     {
     "name": "Нежно-белый стрелолист",
@@ -2325,6 +2390,17 @@
     "active": false
   },
   {
+    "name": "Голубая глициния",
+    "category": "purple",
+    "players": [
+      "Чжао Лу Сы"
+    ],
+    "image": "images/golubaya-glitsiniya.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
     "name": "Белый гладиолус",
     "category": "purple",
     "players": [
@@ -2341,7 +2417,8 @@
     "name": "Розовый амараллис",
     "category": "purple",
     "players": [
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "Тінка"
     ],
     "image": "images/rozovyi-amarallis.webp",
     "points": 23,
@@ -2388,12 +2465,49 @@
     "active": true
   },
   {
+    "name": "Красная глориоза",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/krasnaya-glorioza.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
     "name": "Снежная дафна",
     "category": "purple",
     "players": [
       "ЮньСяои"
     ],
     "image": "images/snezhnaya-dafna.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Туманный стрептокарпус",
+    "category": "purple",
+    "players": [
+      "Avelora",
+      "Тінка",
+      "СонНян"
+    ],
+    "image": "images/tumannyi-streptokarpus.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Золотой пояс",
+    "category": "gold",
+    "players": [
+      "Чжао Лу Сы",
+      "Avelora",
+      "Тінка"
+    ],
+    "image": "images/zolotoy-poyas.webp",
     "points": null,
     "upgradedPoints": null,
     "active": true
