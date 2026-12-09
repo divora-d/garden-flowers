@@ -136,8 +136,8 @@
       "ЮньСяои"
     ],
     "image": "images/belaya-roza-benks.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -174,8 +174,8 @@
       "Тінка"
     ],
     "image": "images/belyi-ofiopogon.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -286,8 +286,8 @@
       "Світлана"
     ],
     "image": "images/goluboi-mekonopsis.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 21,
+    "upgradedPoints": 42,
     "active": true
   },
   {
@@ -329,8 +329,8 @@
       "Тінка"
     ],
     "image": "images/zheltaya-magnoliya.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -900,8 +900,8 @@
       "Тінка"
     ],
     "image": "images/rozovoe-kalanhoe.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -1310,8 +1310,8 @@
       "ЮньСяои"
     ],
     "image": "images/chernilnaya-sosna.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 25,
+    "upgradedPoints": 50,
     "active": true
   },
   {
@@ -1595,8 +1595,8 @@
       "Тінка"
     ],
     "image": "images/goluboi-shipovnik.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -1641,8 +1641,8 @@
       "Чжао Лу Сы"
     ],
     "image": "images/rozovyi-ofiopogon.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -1996,7 +1996,8 @@
       "СонНян",
       "АняРам",
       "Чжао Лу Сы",
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "Avelora"
     ],
     "image": "images/rumyanyi-pion-shaoyao.webp",
     "points": 23,
@@ -2280,8 +2281,8 @@
       "Тінка"
     ],
     "image": "images/zheltyi-gladiolus.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -2556,8 +2557,8 @@
       "Тінка"
     ],
     "image": "images/falenopsis-na-solntse.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 25,
+    "upgradedPoints": 50,
     "active": true
   },
   {
@@ -2601,8 +2602,8 @@
       "Тінка"
     ],
     "image": "images/piknik-zverey.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 28,
+    "upgradedPoints": 56,
     "active": true
   },
   {
@@ -2612,8 +2613,8 @@
       "СонНян"
     ],
     "image": "images/raduzhnye-oblaka.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 25,
+    "upgradedPoints": 50,
     "active": true
   },
   {
@@ -2634,8 +2635,8 @@
       "ЮньСяои"
     ],
     "image": "images/oranzhevaya-alstromeriya.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
