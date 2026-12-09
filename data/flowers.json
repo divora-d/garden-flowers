@@ -2480,7 +2480,8 @@
     "name": "Красная глориоза",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "АняРам"
     ],
     "image": "images/krasnaya-glorioza.webp",
     "points": 23,
@@ -2615,17 +2616,6 @@
     "image": "images/raduzhnye-oblaka.webp",
     "points": 25,
     "upgradedPoints": 50,
-    "active": true
-  },
-  {
-    "name": "Красная глориоза",
-    "category": "purple",
-    "players": [
-      "АняРам"
-    ],
-    "image": "images/krasnaya-glorioza.webp",
-    "points": null,
-    "upgradedPoints": null,
     "active": true
   },
   {
