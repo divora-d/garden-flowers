@@ -132,7 +132,8 @@
     "name": "Белая роза Бэнкс",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/belaya-roza-benks.webp",
     "points": null,
@@ -396,7 +397,8 @@
       "Мэй Мэй",
       "Кім Чі",
       "Divora",
-      "Avelora"
+      "Avelora",
+      "ЧуСюэ"
     ],
     "image": "images/zhemchuzhnaya-magnoliya.webp",
     "points": 25,
@@ -439,7 +441,8 @@
       "Е Сю",
       "Мэй Мэй",
       "ЧуСюэ",
-      "Avelora"
+      "Avelora",
+      "Світлана"
     ],
     "image": "images/zvezdy-v-lepestkah.webp",
     "points": 28,
@@ -698,7 +701,8 @@
     "name": "Оранжевый амараллис",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/oranzhevyi-amarallis.webp",
     "points": 23,
@@ -786,7 +790,8 @@
     "name": "Пламенный амараллис",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/plamennyi-amarallis.webp",
     "points": 23,
@@ -932,7 +937,8 @@
     "players": [
       "Тінка",
       "Ким Мари",
-      "Кім Чі"
+      "Кім Чі",
+      "ЮньСяои"
     ],
     "image": "images/rozovyi-delfinium.webp",
     "points": 23,
@@ -1316,7 +1322,8 @@
       "Мэй Мэй",
       "ЧуСюэ",
       "Кім Чі",
-      "Avelora"
+      "Avelora",
+      "Тінка"
     ],
     "image": "images/zolotisto-belyi-iris.webp",
     "points": 21,
@@ -1449,7 +1456,8 @@
     "name": "Розовая левизия",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/rozovaya-leviziya.webp",
     "points": 23,
@@ -1518,7 +1526,8 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "Кім Чі"
+      "Кім Чі",
+      "ЮньСяои"
     ],
     "image": "images/rozovaya-kosmeya.webp",
     "points": 23,
@@ -1774,7 +1783,8 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "Асто"
+      "Асто",
+      "Vika"
     ],
     "image": "images/zheltaya-leviziya.webp",
     "points": 21,
@@ -2406,7 +2416,8 @@
     "players": [
       "Divora",
       "ЛуНина",
-      "Avelora"
+      "Avelora",
+      "Мэй Мэй"
     ],
     "image": "images/belyi-gladiolus.webp",
     "points": 21,
@@ -2505,9 +2516,135 @@
     "players": [
       "Чжао Лу Сы",
       "Avelora",
-      "Тінка"
+      "Тінка",
+      "ЧуСюэ",
+      "СонНян"
     ],
     "image": "images/zolotoy-poyas.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Белая китайская гвоздика",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/belaya-kitayskaya-gvozdika.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Звёздный клеродендрум",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/zvezdnyi-klerodendrum.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Фаленопсис на солнце",
+    "category": "gold",
+    "players": [
+      "СонНян",
+      "Е Сю",
+      "Тінка"
+    ],
+    "image": "images/falenopsis-na-solntse.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Жёлтая морея",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/zheltaya-moreya.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Танец весёлых облаков",
+    "category": "red",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/tanets-veselykh-oblakov.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Качели кроликов",
+    "category": "gold",
+    "players": [
+      "Тінка",
+      "Avelora"
+    ],
+    "image": "images/kacheli-krolikov.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Пикник зверей",
+    "category": "red",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/piknik-zverey.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Радужные облака",
+    "category": "gold",
+    "players": [
+      "СонНян"
+    ],
+    "image": "images/raduzhnye-oblaka.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Красная глориоза",
+    "category": "purple",
+    "players": [
+      "АняРам"
+    ],
+    "image": "images/krasnaya-glorioza.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Оранжевая альстромерия",
+    "category": "purple",
+    "players": [
+      "ЮньСяои"
+    ],
+    "image": "images/oranzhevaya-alstromeriya.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Кораллово-розовая лашеналия",
+    "category": "purple",
+    "players": [
+      "ЮньСяои"
+    ],
+    "image": "images/korallovo-rozovaya-lashenaliya.webp",
     "points": null,
     "upgradedPoints": null,
     "active": true
