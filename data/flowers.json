@@ -222,7 +222,6 @@
       "ЧуСюэ",
       "ЛуНина",
       "СонНян",
-      "ЛиИюнь",
       "Vika",
       "Avelora",
       "ЮньСяои",
@@ -263,7 +262,6 @@
       "Асто",
       "Чжао Лу Сы",
       "СонНян",
-      "ЛиИюнь",
       "МЕЛКИЙ",
       "Avelora",
       "Світлана",
@@ -370,7 +368,8 @@
       "Тінка",
       "Кім Чі",
       "ЧуСюэ",
-      "Асто"
+      "Асто",
+      "Світлана"
     ],
     "image": "images/zheltyi-mekonopsis.webp",
     "points": 21,
@@ -424,10 +423,20 @@
     "players": [
       "Тінка",
       "Ким Мари",
-      "ЛиИюнь",
       "Чжао Лу Сы"
     ],
     "image": "images/zarevaya-kurkuma.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
+    "name": "Белая куркума",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/belaya-kurkuma.webp",
     "points": 23,
     "upgradedPoints": 46,
     "active": true
@@ -484,7 +493,6 @@
       "Е Сю",
       "Мэй Мэй",
       "СонНян",
-      "ЛиИюнь",
       "ЮньСяои"
     ],
     "image": "images/izumrudnyi-lileinik.webp",
@@ -574,9 +582,9 @@
       "Кім Чі",
       "ЧуСюэ",
       "СонНян",
-      "ЛиИюнь",
       "Avelora",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Чжао Лу Сы"
     ],
     "image": "images/likoris.webp",
     "points": 23,
@@ -673,10 +681,10 @@
       "Чжао Лу Сы",
       "Vika",
       "ЛуНина",
-      "ЛиИюнь",
       "Avelora",
       "Світлана",
-      "НаТаЛи"
+      "НаТаЛи",
+      "Асто"
     ],
     "image": "images/ognennaya-orhideya.webp",
     "points": 21,
@@ -740,7 +748,6 @@
       "Асто",
       "Чжао Лу Сы",
       "СонНян",
-      "ЛиИюнь",
       "МЕЛКИЙ",
       "Avelora",
       "Світлана",
@@ -791,7 +798,8 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Чжао Лу Сы"
     ],
     "image": "images/plamennyi-amarallis.webp",
     "points": 23,
@@ -866,7 +874,8 @@
       "Кім Чі",
       "Divora",
       "ЧуСюэ",
-      "Avelora"
+      "Avelora",
+      "ЮньСяои"
     ],
     "image": "images/roza-shampan.webp",
     "points": 21,
@@ -967,8 +976,7 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "Чжао Лу Сы",
-      "ЛиИюнь"
+      "Чжао Лу Сы"
     ],
     "image": "images/rozovyi-pion-shaoyao.webp",
     "points": 23,
@@ -987,7 +995,9 @@
       "Кім Чі",
       "ЧуСюэ",
       "Avelora",
-      "Vika"
+      "Vika",
+      "ЮньСяои",
+      "СонНян"
     ],
     "image": "images/rozovyi-spatifillum.webp",
     "points": 21,
@@ -1066,7 +1076,6 @@
       "Кім Чі",
       "Асто",
       "СонНян",
-      "ЛиИюнь",
       "Avelora",
       "ЧуСюэ",
       "Світлана",
@@ -1083,7 +1092,6 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "ЛиИюнь",
       "Чжао Лу Сы",
       "ЮньСяои"
     ],
@@ -1203,7 +1211,6 @@
       "ЛуНина",
       "Чжао Лу Сы",
       "СонНян",
-      "ЛиИюнь",
       "МЕЛКИЙ",
       "Avelora",
       "ЮньСяои"
@@ -1256,7 +1263,8 @@
     "players": [
       "Тінка",
       "Ким Мари",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Мэй Мэй"
     ],
     "image": "images/tsvetushchie-zvezdy.webp",
     "points": null,
@@ -1288,7 +1296,10 @@
       "Кім Чі",
       "ЧуСюэ",
       "Avelora",
-      "ЮньСяои"
+      "ЮньСяои",
+      "ХваЧен",
+      "СонНян",
+      "ЛуНина"
     ],
     "image": "images/tsikas-lazurnyi.webp",
     "points": 23,
@@ -1349,8 +1360,7 @@
       "Ким Мари",
       "Е Сю",
       "Мэй Мэй",
-      "СонНян",
-      "ЛиИюнь"
+      "СонНян"
     ],
     "image": "images/vesti-ot-tsvetov.webp",
     "points": 25,
@@ -1397,7 +1407,8 @@
       "Тінка",
       "ЧуСюэ",
       "Чжао Лу Сы",
-      "Світлана"
+      "Світлана",
+      "Асто"
     ],
     "image": "images/temnyi-georgin.webp",
     "points": 21,
@@ -1539,7 +1550,6 @@
     "category": "purple",
     "players": [
       "Тінка",
-      "ЛиИюнь",
       "ЧуСюэ",
       "Avelora",
       "Світлана"
@@ -1812,8 +1822,8 @@
       "Кім Чі",
       "АняРам",
       "Асто",
-      "ЛиИюнь",
-      "СонНян"
+      "СонНян",
+      "ЮньСяои"
     ],
     "image": "images/oblachnyi-pion-shaoyao.webp",
     "points": 21,
@@ -1872,8 +1882,7 @@
       "Divora",
       "Ким Мари",
       "ЧуСюэ",
-      "Тінка",
-      "ЛиИюнь"
+      "Тінка"
     ],
     "image": "images/fioletovyi-delfinium.webp",
     "points": 21,
@@ -2053,7 +2062,8 @@
     "name": "Жёлтая роза Бэнкс",
     "category": "purple",
     "players": [
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "Тінка"
     ],
     "image": "images/zheltaya-roza-benks.webp",
     "points": 23,
@@ -2161,7 +2171,6 @@
       "ЛуНина",
       "Світлана",
       "ЧуСюэ",
-      "ЛиИюнь",
       "Кім Чі",
       "АняРам",
       "Vika",
@@ -2319,8 +2328,7 @@
     "category": "gold",
     "players": [
       "СонНян",
-      "Тінка",
-      "ЛиИюнь"
+      "Тінка"
     ],
     "image": "images/zolotaya-ladya.webp",
     "points": 25,
@@ -2404,7 +2412,8 @@
     "name": "Голубая глициния",
     "category": "purple",
     "players": [
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "Тінка"
     ],
     "image": "images/golubaya-glitsiniya.webp",
     "points": null,
@@ -2418,7 +2427,8 @@
       "Divora",
       "ЛуНина",
       "Avelora",
-      "Мэй Мэй"
+      "Мэй Мэй",
+      "Світлана"
     ],
     "image": "images/belyi-gladiolus.webp",
     "points": 21,
@@ -2513,6 +2523,17 @@
     "active": true
   },
   {
+    "name": "Розовый стрептокарпус",
+    "category": "purple",
+    "players": [
+      "СонНян"
+    ],
+    "image": "images/rozovyi-streptokarpus.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
     "name": "Золотой пояс",
     "category": "gold",
     "players": [
@@ -2520,7 +2541,11 @@
       "Avelora",
       "Тінка",
       "ЧуСюэ",
-      "СонНян"
+      "СонНян",
+      "ЮньСяои",
+      "Мэй Мэй",
+      "Ким Мари",
+      "ЛуНина"
     ],
     "image": "images/zolotoy-poyas.webp",
     "points": null,
@@ -2630,12 +2655,34 @@
     "active": true
   },
   {
+    "name": "Нефритовая альстромерия",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/nefritovaya-alstromeriya.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
     "name": "Кораллово-розовая лашеналия",
     "category": "purple",
     "players": [
       "ЮньСяои"
     ],
     "image": "images/korallovo-rozovaya-lashenaliya.webp",
+    "points": null,
+    "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Абрикосово-жёлтая лашеналия",
+    "category": "purple",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/abrikosovo-zheltaya-lashenaliya.webp",
     "points": null,
     "upgradedPoints": null,
     "active": true
