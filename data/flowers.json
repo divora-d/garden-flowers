@@ -1427,8 +1427,8 @@
       "Тінка"
     ],
     "image": "images/zvezdnaya-kletka.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 25,
+    "upgradedPoints": 50,
     "active": true
   },
   {
@@ -2651,8 +2651,8 @@
       "Тінка"
     ],
     "image": "images/belaya-kitayskaya-gvozdika.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
