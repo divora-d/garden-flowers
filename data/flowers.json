@@ -2699,8 +2699,8 @@
       "Avelora"
     ],
     "image": "images/tanets-veselykh-oblakov.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 28,
+    "upgradedPoints": 56,
     "active": true
   },
   {
