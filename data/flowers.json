@@ -2767,8 +2767,8 @@
       "ЮньСяои"
     ],
     "image": "images/korallovo-rozovaya-lashenaliya.webp",
-    "points": null,
-    "upgradedPoints": null,
+    "points": 23,
+    "upgradedPoints": 46,
     "active": true
   },
   {
@@ -2778,8 +2778,89 @@
       "Тінка"
     ],
     "image": "images/abrikosovo-zheltaya-lashenaliya.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+    {
+    "name": "Месяц солнца",
+    "category": "red",
+    "players": [
+      "Ким Мари"
+    ],
+    "image": "images/mesyats-solntsa.webp",
+    "points": 28,
+    "upgradedPoints": 56,
+    "active": true
+  },
+  {
+    "name": "Фиолетовый шафран",
+    "category": "purple",
+    "players": [
+      "Ким Мари"
+    ],
+    "image": "images/fioletovyi-shafran.webp",
     "points": null,
     "upgradedPoints": null,
+    "active": true
+  },
+  {
+    "name": "Жимолость",
+    "category": "purple",
+    "players": [
+      "Ким Мари"
+    ],
+    "image": "images/zhimolost.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
+    "name": "Звездная ладья",
+    "category": "gold",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/zvezdnaya-ladya.webp",
+    "points": 25,
+    "upgradedPoints": 50,
+    "active": true
+  },
+  {
+    "name": "Цветущая книга",
+    "category": "gold",
+    "players": [
+      "Тінка"
+    ],
+    "image": "images/tsvetushchaya-kniga.webp",
+    "points": 25,
+    "upgradedPoints": 50,
+    "active": true
+  },
+  {
+    "name": "Сборник ирисов",
+    "category": "gold",
+    "players": [
+      "СонНян",
+      "Тінка"
+    ],
+    "image": "images/sbornik-irisov.webp",
+    "points": 25,
+    "upgradedPoints": 50,
+    "active": true
+  },
+  {
+    "name": "Цветы на закате",
+    "category": "gold",
+    "players": [
+      "Avelora",
+      "СонНян",
+      "ЮньСяои",
+      "Тінка"
+    ],
+    "image": "images/tsvety-na-zakate.webp",
+    "points": 25,
+    "upgradedPoints": 50,
     "active": true
   }
 ]
