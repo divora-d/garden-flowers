@@ -41,7 +41,10 @@
       "ЧуСюэ",
       "Avelora",
       "Світлана",
-      "Тінка"
+      "Тінка",
+      "ЮньСяои",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/alyi-himonant.webp",
     "points": 21,
@@ -104,7 +107,9 @@
       "Е Сю",
       "АняРам",
       "Асто",
-      "Тінка"
+      "Тінка",
+      "ЮньСяои",
+      "АленСян"
     ],
     "image": "images/belaya-anemona.webp",
     "points": 21,
@@ -160,7 +165,8 @@
       "Тінка",
       "Ким Мари",
       "Vika",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян"
     ],
     "image": "images/belyi-klematis.webp",
     "points": 23,
@@ -189,7 +195,9 @@
       "Світлана",
       "ЛуНина",
       "Avelora",
-      "НаТаЛи"
+      "НаТаЛи",
+      "СонНян",
+      "АленСян"
     ],
     "image": "images/brunfelsiya.webp",
     "points": 21,
@@ -225,7 +233,8 @@
       "Vika",
       "Avelora",
       "ЮньСяои",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "АленСян"
     ],
     "image": "images/vifleemskaya-zvezda.webp",
     "points": 23,
@@ -265,7 +274,9 @@
       "МЕЛКИЙ",
       "Avelora",
       "Світлана",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/golubaya-petuniya.webp",
     "points": 21,
@@ -281,7 +292,8 @@
       "ЧуСюэ",
       "ЛэйНин",
       "Чжао Лу Сы",
-      "Світлана"
+      "Світлана",
+      "Юляшка"
     ],
     "image": "images/goluboi-mekonopsis.webp",
     "points": 21,
@@ -313,7 +325,10 @@
       "ХваЧен",
       "ЧуСюэ",
       "ЛуНина",
-      "Avelora"
+      "Avelora",
+      "Світлана",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/durman.webp",
     "points": 21,
@@ -397,7 +412,8 @@
       "Кім Чі",
       "Divora",
       "Avelora",
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "ЮньСяои"
     ],
     "image": "images/zhemchuzhnaya-magnoliya.webp",
     "points": 25,
@@ -524,7 +540,8 @@
       "ЧуСюэ",
       "ХваЧен",
       "Чжао Лу Сы",
-      "ХваЧен"
+      "ХваЧен",
+      "ЮньСяои"
     ],
     "image": "images/lazurnaya-enotera.webp",
     "points": 21,
@@ -584,7 +601,8 @@
       "СонНян",
       "Avelora",
       "ЮньСяои",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "АняРам"
     ],
     "image": "images/likoris.webp",
     "points": 23,
@@ -751,7 +769,9 @@
       "МЕЛКИЙ",
       "Avelora",
       "Світлана",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/padub-mutovchatyi.webp",
     "points": 21,
@@ -786,7 +806,8 @@
       "СонНян",
       "Avelora",
       "ЧуСюэ",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Юляшка"
     ],
     "image": "images/pion-rozovyi-kvarts.webp",
     "points": 25,
@@ -875,7 +896,9 @@
       "Divora",
       "ЧуСюэ",
       "Avelora",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Ким Мари",
+      "Чжао Лу Сы"
     ],
     "image": "images/roza-shampan.webp",
     "points": 21,
@@ -895,7 +918,8 @@
       "Avelora",
       "ХваЧен",
       "Світлана",
-      "ХваЧен"
+      "ХваЧен",
+      "ЮньСяои"
     ],
     "image": "images/rozovaya-enotera.webp",
     "points": 21,
@@ -933,7 +957,9 @@
       "МЕЛКИЙ",
       "Avelora",
       "Світлана",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/rozovyi-gibiskus.webp",
     "points": 21,
@@ -1008,7 +1034,8 @@
     "name": "Розовый химонант",
     "category": "gold",
     "players": [
-      "Тінка"
+      "Тінка",
+      "Мэй Мэй"
     ],
     "image": "images/rozovyi-himonant.webp",
     "points": 25,
@@ -1096,6 +1123,17 @@
       "ЮньСяои"
     ],
     "image": "images/sumerechnaya-akvilegiya.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
+    "name": "Красная аквилегия",
+    "category": "purple",
+    "players": [
+      "Чжао Лу Сы"
+    ],
+    "image": "images/krasnaya-akvilegiya.webp",
     "points": 23,
     "upgradedPoints": 46,
     "active": true
@@ -1213,7 +1251,8 @@
       "СонНян",
       "МЕЛКИЙ",
       "Avelora",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян"
     ],
     "image": "images/hlopkovyi-mishka.webp",
     "points": 23,
@@ -1299,7 +1338,9 @@
       "ЮньСяои",
       "ХваЧен",
       "СонНян",
-      "ЛуНина"
+      "ЛуНина",
+      "Чжао Лу Сы",
+      "АленСян"
     ],
     "image": "images/tsikas-lazurnyi.webp",
     "points": 23,
@@ -1318,7 +1359,8 @@
       "Асто",
       "СонНян",
       "ЧуСюэ",
-      "ЮньСяои"
+      "ЮньСяои",
+      "Юляшка"
     ],
     "image": "images/chernilnaya-sosna.webp",
     "points": 25,
@@ -1408,7 +1450,9 @@
       "ЧуСюэ",
       "Чжао Лу Сы",
       "Світлана",
-      "Асто"
+      "Асто",
+      "Юляшка",
+      "Avelora"
     ],
     "image": "images/temnyi-georgin.webp",
     "points": 21,
@@ -1522,10 +1566,22 @@
     "active": true
   },
   {
-    "name": "Розовая спирея",
+    "name": "Белый кампсис",
     "category": "purple",
     "players": [
       "Тінка"
+    ],
+    "image": "images/belyi-kapmasis.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
+    "name": "Розовая спирея",
+    "category": "purple",
+    "players": [
+      "Тінка",
+      "Мэй Мэй"
     ],
     "image": "images/rozovaya-spireya.webp",
     "points": 23,
@@ -1552,7 +1608,8 @@
       "Тінка",
       "ЧуСюэ",
       "Avelora",
-      "Світлана"
+      "Світлана",
+      "Юляшка"
     ],
     "image": "images/belyi-tsimbidium.webp",
     "points": 21,
@@ -1580,7 +1637,8 @@
     "players": [
       "Тінка",
       "ХваЧен",
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "Юляшка"
     ],
     "image": "images/persikovyi-georgin.webp",
     "points": 21,
@@ -1659,7 +1717,8 @@
     "name": "Лунное мерцание",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "ЮньСяои"
     ],
     "image": "images/lunnoe-mertsanie.webp",
     "points": 23,
@@ -1839,7 +1898,8 @@
       "Кім Чі",
       "АняРам",
       "Асто",
-      "ЧуСюэ"
+      "ЧуСюэ",
+      "Юляшка"
     ],
     "image": "images/rozovaya-anemona.webp",
     "points": 21,
@@ -1854,7 +1914,8 @@
       "Асто",
       "Акерке",
       "ХваЧен",
-      "Тінка"
+      "Тінка",
+      "Divora"
     ],
     "image": "images/oranzhevyi-korall.webp",
     "points": 21,
@@ -1868,7 +1929,9 @@
       "Ким Мари",
       "ЧуСюэ",
       "Асто",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "Тінка",
+      "Юляшка"
     ],
     "image": "images/rozovyi-korall.webp",
     "points": 21,
@@ -1882,7 +1945,9 @@
       "Divora",
       "Ким Мари",
       "ЧуСюэ",
-      "Тінка"
+      "Тінка",
+      "Avelora",
+      "Мэй Мэй"
     ],
     "image": "images/fioletovyi-delfinium.webp",
     "points": 21,
@@ -1925,7 +1990,8 @@
       "АняРам",
       "Асто",
       "СонНян",
-      "Чжао Лу Сы"
+      "Чжао Лу Сы",
+      "Юляшка"
     ],
     "image": "images/fioletovaya-anemona.webp",
     "points": 21,
@@ -1975,7 +2041,8 @@
     "players": [
       "Мэй Мэй",
       "СонНян",
-      "Кім Чі"
+      "Кім Чі",
+      "Юляшка"
     ],
     "image": "images/temno-krasnyi-moroznik.webp",
     "points": 21,
@@ -2006,7 +2073,8 @@
       "АняРам",
       "Чжао Лу Сы",
       "ЧуСюэ",
-      "Avelora"
+      "Avelora",
+      "АленСян"
     ],
     "image": "images/rumyanyi-pion-shaoyao.webp",
     "points": 23,
@@ -2051,7 +2119,8 @@
     "name": "Фиолетовый звездный флокс",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "АняРам"
     ],
     "image": "images/fioletovyi-zvezdnyi-floks.webp",
     "points": null,
@@ -2087,7 +2156,8 @@
     "players": [
       "ЧуСюэ",
       "Асто",
-      "Divora"
+      "Divora",
+      "Юляшка"
     ],
     "image": "images/oranzhevaya-aktiniya.webp",
     "points": 21,
@@ -2103,7 +2173,8 @@
       "Кім Чі",
       "ЮньСяои",
       "Vika",
-      "Мэй Мэй"
+      "Мэй Мэй",
+      "Тінка"
     ],
     "image": "images/zheltaya-enotera.webp",
     "points": 21,
@@ -2177,7 +2248,9 @@
       "Divora",
       "Avelora",
       "Мэй Мэй",
-      "Асто"
+      "Асто",
+      "АленСян",
+      "Юляшка"
     ],
     "image": "images/sirenevaya-babochka.webp",
     "points": 25,
@@ -2254,7 +2327,8 @@
     "name": "Золотая протея",
     "category": "gold",
     "players": [
-      "Тінка"
+      "Тінка",
+      "АняРам"
     ],
     "image": "images/zolotaya-proteya.webp",
     "points": 25,
@@ -2468,9 +2542,22 @@
       "Avelora",
       "ЧуСюэ",
       "Тінка",
-      "ЮньСяои"
+      "ЮньСяои",
+      "АленСян"
     ],
     "image": "images/alyi-travyanistyi-gibiskus.webp",
+    "points": 23,
+    "upgradedPoints": 46,
+    "active": true
+  },
+  {
+    "name": "Белый травянистый гибискус",
+    "category": "purple",
+    "players": [
+      "ЮньСяои",
+      "СонНян"
+    ],
+    "image": "images/belyi-travyanistyi-gibiskus.webp",
     "points": 23,
     "upgradedPoints": 46,
     "active": true
@@ -2479,7 +2566,8 @@
     "name": "Оранжевая глориоза",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "АняРам"
     ],
     "image": "images/oranzhevaya-glorioza.webp",
     "points": 23,
@@ -2526,7 +2614,8 @@
     "name": "Розовый стрептокарпус",
     "category": "purple",
     "players": [
-      "СонНян"
+      "СонНян",
+      "ЮньСяои"
     ],
     "image": "images/rozovyi-streptokarpus.webp",
     "points": null,
@@ -2545,7 +2634,10 @@
       "ЮньСяои",
       "Мэй Мэй",
       "Ким Мари",
-      "ЛуНина"
+      "ЛуНина",
+      "Divora",
+      "АленСян",
+      "АняРам"
     ],
     "image": "images/zolotoy-poyas.webp",
     "points": null,
@@ -2591,7 +2683,8 @@
     "name": "Жёлтая морея",
     "category": "purple",
     "players": [
-      "Тінка"
+      "Тінка",
+      "АняРам"
     ],
     "image": "images/zheltaya-moreya.webp",
     "points": null,
@@ -2602,7 +2695,8 @@
     "name": "Танец весёлых облаков",
     "category": "red",
     "players": [
-      "Тінка"
+      "Тінка",
+      "Avelora"
     ],
     "image": "images/tanets-veselykh-oblakov.webp",
     "points": null,
@@ -2647,7 +2741,8 @@
     "name": "Оранжевая альстромерия",
     "category": "purple",
     "players": [
-      "ЮньСяои"
+      "ЮньСяои",
+      "Тінка"
     ],
     "image": "images/oranzhevaya-alstromeriya.webp",
     "points": 23,
