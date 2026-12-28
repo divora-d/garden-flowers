@@ -89,7 +89,6 @@ function openFlowerModal(flower) {
             modalPlayers.appendChild(item);
         });
     }
-}
 
     flowerModal.showModal();
 }
