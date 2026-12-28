@@ -59,7 +59,7 @@ function populatePlayerFilter() {
         ...new Set(
             flowers.flatMap((flower) => flower.players ?? [])
         )
-    ].sort((a, b) => a.localeCompare(b, "ru"));
+    ].sort((a, b) => a.localeCompare(b, "uk"));
 
     players.forEach((player) => {
         const option = document.createElement("option");
@@ -75,7 +75,8 @@ function openFlowerModal(flower) {
     modalTitle.textContent = flower.name;
     modalPlayers.innerHTML = "";
 
-    const players = flower.players ?? [];
+    const players = [...(flower.players ?? [])]
+        .sort((a, b) => a.localeCompare(b, "uk"));
 
     if (players.length === 0) {
         const item = document.createElement("li");
@@ -88,6 +89,7 @@ function openFlowerModal(flower) {
             modalPlayers.appendChild(item);
         });
     }
+}
 
     flowerModal.showModal();
 }
